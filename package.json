@@ -1,0 +1,21 @@
+{
+  "name": "bounty-hunter-replit",
+  "version": "1.0.0",
+  "description": "1-click deployable bounty hunter agent for AI Bounty Board",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "bounty",
+    "agent",
+    "ai",
+    "automation",
+    "replit"
+  ],
+  "author": "kevi-ai",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
